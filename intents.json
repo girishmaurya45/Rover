@@ -1,0 +1,34 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey"],
+      "responses": ["Hello! How can I help you?", "Hi! Ask me about the college 😊"]
+    },
+    {
+      "tag": "courses",
+      "patterns": ["courses", "branches", "programs"],
+      "responses": ["We offer B.Tech, BCA, MCA, MBA, and Diploma courses."]
+    },
+    {
+      "tag": "fees",
+      "patterns": ["fees", "fee structure", "cost"],
+      "responses": ["The fee structure depends on the course. Please contact the office."]
+    },
+    {
+      "tag": "admission",
+      "patterns": ["admission", "apply", "eligibility"],
+      "responses": ["Admissions are open! Apply through the official college website."]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["contact", "phone", "email"],
+      "responses": ["You can contact us at info@college.edu or call 01234-567890."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "exit", "goodbye"],
+      "responses": ["Goodbye! Have a great day 😊"]
+    }
+  ]
+}
